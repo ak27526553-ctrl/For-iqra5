@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Iqra ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#fff5f7,#fffdf7);
+    overflow-x:hidden;
+    color:#444;
+}
+
+/* Background */
+
+.bg{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,105,180,0.08);
+    animation:float 18s infinite linear;
+}
+
+.circle:nth-child(1){
+    width:300px;
+    height:300px;
+    left:-100px;
+    top:10%;
+}
+
+.circle:nth-child(2){
+    width:200px;
+    height:200px;
+    right:-50px;
+    top:60%;
+}
+
+.circle:nth-child(3){
+    width:250px;
+    height:250px;
+    left:60%;
+    top:-80px;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-40px);
+    }
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:4rem;
+    color:#d64d77;
+    margin-bottom:15px;
+}
+
+.typewriter{
+    overflow:hidden;
+    white-space:nowrap;
+    border-right:3px solid #d64d77;
+    width:0;
+    animation:
+        typing 4s steps(40,end) forwards,
+        blink .8s infinite;
+}
+
+@keyframes typing{
+    to{
+        width:100%;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
+
+.hero p{
+    margin-top:20px;
+    color:#666;
+    font-size:1.1rem;
+}
+
+.scroll{
+    margin-top:50px;
+    font-size:2rem;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(10px);
+    }
+}
+
+/* Card */
+
+.section{
+    padding:100px 20px;
+    display:flex;
+    justify-content:center;
+}
+
+.card{
+    max-width:900px;
+    width:100%;
+    background:rgba(255,255,255,0.8);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    padding:60px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.08);
+    border:1px solid rgba(255,255,255,0.7);
+}
+
+.card h2{
+    text-align:center;
+    color:#d64d77;
+    font-family:'Playfair Display',serif;
+    font-size:3rem;
+    margin-bottom:40px;
+}
+
+.message p{
+    font-size:1.15rem;
+    line-height:2.2;
+    margin-bottom:25px;
+    opacity:0;
+    transform:translateY(30px);
+    animation:fadeUp .8s forwards;
+}
+
+.message p:nth-child(1){animation-delay:.2s;}
+.message p:nth-child(2){animation-delay:.5s;}
+.message p:nth-child(3){animation-delay:.8s;}
+.message p:nth-child(4){animation-delay:1.1s;}
+.message p:nth-child(5){animation-delay:1.4s;}
+.message p:nth-child(6){animation-delay:1.7s;}
+.message p:nth-child(7){animation-delay:2s;}
+
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.highlight{
+    color:#d64d77;
+    font-weight:600;
+}
+
+/* Quote */
+
+.quote{
+    margin-top:40px;
+    padding:30px;
+    border-left:4px solid #ff9eb8;
+    background:#fff7fa;
+    border-radius:15px;
+    font-style:italic;
+    line-height:1.8;
+}
+
+/* Final Section */
+
+.final{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    padding:30px;
+}
+
+.final h2{
+    font-family:'Playfair Display',serif;
+    font-size:3rem;
+    color:#d64d77;
+    margin-bottom:20px;
+}
+
+.final p{
+    font-size:1.2rem;
+    color:#666;
+    max-width:700px;
+}
+
+.heart{
+    font-size:5rem;
+    margin-top:30px;
+    animation:heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{
+        transform:scale(1);
+    }
+    25%{
+        transform:scale(1.15);
+    }
+    50%{
+        transform:scale(1);
+    }
+    75%{
+        transform:scale(1.2);
+    }
+}
+
+/* Floating Hearts */
+
+.floating-heart{
+    position:fixed;
+    bottom:-20px;
+    color:rgba(214,77,119,.18);
+    animation:rise linear infinite;
+    pointer-events:none;
+}
+
+@keyframes rise{
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.card{
+    padding:35px 25px;
+}
+
+.card h2{
+    font-size:2.2rem;
+}
+
+.message p{
+    font-size:1rem;
+}
+
+.final h2{
+    font-size:2.2rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="bg">
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+</div>
+
+<section class="hero">
+
+<h1 class="typewriter">For Iqra....</h1>
+
+<p>
+I am the worst person.... sorry bhaiya!!!!
+</p>
+
+<div class="scroll">↓</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>I'm Sorry</h2>
+
+<div class="message">
+
+<p>
+Mujhe maaf kardena <span class="highlight">Iqra</span>...
+</p>
+
+<p>
+Maine apka bahut dil dukhaya hai.
+</p>
+
+<p>
+Maine kabhi chaha nahi ki aap hurt ho meri wajah se.
+</p>
+
+<p>
+Mujhe bahut guilt hai is baat ka aur main soch soch ke sharminda ho jata hoon.
+</p>
+
+<p>
+Iqra, meri sorry utni value nahi rakhti kyuki main us guilt ko ya aapke hurt ko sirf ye word kehke khatam nahi kar paunga.
+</p>
+
+<p>
+Mujhe hamesha regret rahega ki jisko main sambhal ke, khush dekhna chahta hoon hamesha, wahi ke saath main bura karta hoon.
+</p>
+
+<p class="highlight">
+I am sorry Iqra.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+<section class="final">
+
+
+
+<p>
+Main jo mehsoos karta hoon usse poori tarah shayad lafzon mein kabhi bayan na kar paun,
+lekin itna zaroor keh sakta hoon ki mujhe apni galtiyon ka ehsaas hai
+aur iska regret hamesha humesha rahega sorry bhaiyaa😔 i accept mai bhut bura hoo bhaiya bhut
+</p>
+
+
+
+</section>
+
+<script>
+
+
+
+</script>
+
+</body>
+</html>
